@@ -1,0 +1,84 @@
+{
+  "source": "scripted",
+  "buildDigest": "sha256:d1e86d3624ae693149f6e89e4cc8ce783fde94d37bbb59c3c180d6b53f5d2616",
+  "engine": "Chromium 159.0.8154.6",
+  "seed": 42,
+  "runs": [
+    {
+      "width": 1280,
+      "height": 800,
+      "locale": "zh-CN",
+      "input": "click",
+      "frames": {
+        "opening": "zh-CN-1280-opening.png",
+        "choice": "zh-CN-1280-choice.png",
+        "middle": "zh-CN-1280-middle.png",
+        "path": "zh-CN-1280-path.png",
+        "detour": "zh-CN-1280-detour.png",
+        "path-detour": "zh-CN-1280-path-detour.png",
+        "ending": "zh-CN-1280-ending.png",
+        "blocked-path": "zh-CN-1280-blocked-path.png",
+        "alternate-ending": "zh-CN-1280-alternate-ending.png",
+        "retry": "zh-CN-1280-retry.png"
+      },
+      "issues": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "locale": "en",
+      "input": "click",
+      "frames": {
+        "opening": "en-1280-opening.png",
+        "choice": "en-1280-choice.png",
+        "middle": "en-1280-middle.png",
+        "path": "en-1280-path.png",
+        "detour": "en-1280-detour.png",
+        "path-detour": "en-1280-path-detour.png",
+        "ending": "en-1280-ending.png",
+        "blocked-path": "en-1280-blocked-path.png",
+        "alternate-ending": "en-1280-alternate-ending.png",
+        "retry": "en-1280-retry.png"
+      },
+      "issues": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "zh-CN",
+      "input": "tap",
+      "frames": {
+        "opening": "zh-CN-390-opening.png",
+        "choice": "zh-CN-390-choice.png",
+        "middle": "zh-CN-390-middle.png",
+        "path": "zh-CN-390-path.png",
+        "detour": "zh-CN-390-detour.png",
+        "path-detour": "zh-CN-390-path-detour.png",
+        "ending": "zh-CN-390-ending.png",
+        "blocked-path": "zh-CN-390-blocked-path.png",
+        "alternate-ending": "zh-CN-390-alternate-ending.png",
+        "retry": "zh-CN-390-retry.png"
+      },
+      "issues": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "locale": "en",
+      "input": "tap",
+      "frames": {
+        "opening": "en-390-opening.png",
+        "choice": "en-390-choice.png",
+        "middle": "en-390-middle.png",
+        "path": "en-390-path.png",
+        "detour": "en-390-detour.png",
+        "path-detour": "en-390-path-detour.png",
+        "ending": "en-390-ending.png",
+        "blocked-path": "en-390-blocked-path.png",
+        "alternate-ending": "en-390-alternate-ending.png",
+        "retry": "en-390-retry.png"
+      },
+      "issues": []
+    }
+  ]
+}

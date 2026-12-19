@@ -1,0 +1,154 @@
+{
+  "titles": {
+    "zh-CN": "海风镇的90天",
+    "en": "90 Days in Seabreeze"
+  },
+  "logos": {
+    "zh-CN": "海风镇的90天",
+    "en": "90 DAYS IN SEABREEZE"
+  },
+  "covers": {
+    "zh-CN": {
+      "16x9": {
+        "png": "store/cover-16x9.zh-CN.png",
+        "webp": "store/cover-16x9.zh-CN.webp",
+        "width": 1920,
+        "height": 1080,
+        "lines": [
+          "海风镇的90天"
+        ],
+        "fontPx": 201,
+        "ink": {
+          "left": 307,
+          "top": 102,
+          "width": 1283,
+          "height": 265
+        },
+        "box": [
+          0.08,
+          0.04,
+          0.92,
+          0.34
+        ],
+        "logoShare": 0.2454,
+        "edgeContrast": 8.28,
+        "behind": "#98cdf7"
+      },
+      "3x4": {
+        "png": "store/cover-3x4.zh-CN.png",
+        "webp": "store/cover-3x4.zh-CN.webp",
+        "width": 1200,
+        "height": 1600,
+        "lines": [
+          "海风镇的",
+          "90天"
+        ],
+        "fontPx": 149,
+        "ink": {
+          "left": 270,
+          "top": 107,
+          "width": 644,
+          "height": 337
+        },
+        "box": [
+          0.05,
+          0.04,
+          0.95,
+          0.28
+        ],
+        "logoShare": 0.2106,
+        "edgeContrast": 4.86,
+        "behind": "#449cf2"
+      },
+      "hub": {
+        "webp": "store/hub-cover.zh-CN.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 65968,
+        "budget": 3000000
+      }
+    },
+    "en": {
+      "16x9": {
+        "png": "store/cover-16x9.en.png",
+        "webp": "store/cover-16x9.en.webp",
+        "width": 1920,
+        "height": 1080,
+        "lines": [
+          "90",
+          "DAYS IN SEABREEZE"
+        ],
+        "fontPx": 137,
+        "ink": {
+          "left": 253,
+          "top": 81,
+          "width": 1398,
+          "height": 283
+        },
+        "box": [
+          0.08,
+          0.04,
+          0.92,
+          0.34
+        ],
+        "logoShare": 0.262,
+        "edgeContrast": 8.1,
+        "behind": "#94cbf7"
+      },
+      "3x4": {
+        "png": "store/cover-3x4.en.png",
+        "webp": "store/cover-3x4.en.webp",
+        "width": 1200,
+        "height": 1600,
+        "lines": [
+          "90 DAYS IN",
+          "SEABREEZE"
+        ],
+        "fontPx": 156,
+        "ink": {
+          "left": 144,
+          "top": 116,
+          "width": 895,
+          "height": 322
+        },
+        "box": [
+          0.05,
+          0.04,
+          0.95,
+          0.28
+        ],
+        "logoShare": 0.2013,
+        "edgeContrast": 4.86,
+        "behind": "#449cf2"
+      },
+      "hub": {
+        "webp": "store/hub-cover.en.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 65508,
+        "budget": 3000000
+      }
+    },
+    "sheet": "store/pack-sheet.jpg",
+    "keyart": {
+      "16x9": {
+        "file": "store/keyart-16x9.png",
+        "width": 1920,
+        "height": 1080,
+        "sha256": "0898c805cfed8f9d7c16634a5a2e1b50b4f6d021b81d6fa478f51c1b011c0cef"
+      },
+      "3x4": {
+        "file": "store/keyart-3x4.png",
+        "width": 1200,
+        "height": 1600,
+        "sha256": "03a8950711a60c63c01d5835b61c4c34b3c0862e9903b4933eb3bfd9c1aa8741"
+      }
+    },
+    "font": {
+      "family": "Seabreeze Pixel",
+      "source": "game/assets/pixel.woff2",
+      "license": null
+    }
+  },
+  "registryCover": "game/assets/cover.webp"
+}

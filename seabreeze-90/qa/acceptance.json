@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "buildDigest": "sha256:d1e86d3624ae693149f6e89e4cc8ce783fde94d37bbb59c3c180d6b53f5d2616",
+  "grades": {
+    "stability": "A",
+    "playability": "B",
+    "visuals": "B",
+    "interactionFeedback": "B"
+  },
+  "visualReview": {
+    "reviewer": "p33333333333333l",
+    "verdict": "pass"
+  },
+  "ownerAcceptance": {
+    "owner": "p33333333333333l",
+    "verdict": "pass"
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "game": "seabreeze-90",
+  "gameVersion": "1.0.1",
+  "at": "2026-12-19T15:49:45.442Z",
+  "scope": "full",
+  "status": "PASS",
+  "suites": {
+    "packageSafety": {
+      "status": "PASS",
+      "summary": "Package inventory and entry checked",
+      "details": {
+        "problems": [],
+        "portfolio": true
+      }
+    },
+    "assets": {
+      "status": "PASS",
+      "summary": "25 asset files (code 23, reuse 2)",
+      "details": {
+        "problems": [],
+        "notes": [
+          "25 asset files (code 23, reuse 2)"
+        ],
+        "stats": {
+          "files": 25,
+          "pixelFiles": 18,
+          "bySource": {
+            "code": 23,
+            "reuse": 2
+          }
+        }
+      }
+    },
+    "player": {
+      "status": "PASS",
+      "summary": "Repeated visible input transitions on each declared platform",
+      "details": {
+        "mode": "finite",
+        "profiles": [
+          {
+            "platform": "desktop",
+            "errors": [],
+            "runs": [
+              [
+                {
+                  "step": 0,
+                  "observed": "下午要认路，出门前先看看精力还剩多少。",
+                  "hash": "d061ecc5"
+                },
+                {
+                  "step": 1,
+                  "observed": "一双空着的雨靴",
+                  "hash": "cd283af"
+                },
+                {
+                  "step": 2,
+                  "observed": "想请人一起试走，先把上次失约的事说开。",
+                  "hash": "cf804c52"
+                },
+                {
+                  "step": 3,
+                  "observed": "第一位问路的客人",
+                  "hash": "20a3b904"
+                },
+                {
+                  "step": 4,
+                  "observed": "把自己卡住的地方录下来，下次试走就知道该听哪一句。",
+                  "hash": "1d094c27"
+                },
+                {
+                  "step": 5,
+                  "observed": "灯塔怎么走？",
+                  "hash": "2ff1885d"
+                },
+                {
+                  "step": 6,
+                  "observed": "Turn right …",
+                  "hash": "e22b980e"
+                },
+                {
+                  "step": 7,
+                  "observed": "把地标接在 at 后面，听的人才知道在哪儿转。",
+                  "hash": "47d7ec52"
+                },
+                {
+                  "step": 8,
+                  "observed": "一封长邮件",
+                  "hash": "7a5fbed5"
+                },
+                {
+                  "step": 9,
+                  "observed": "挑路线的毛病用不着房号。这里的 AI 回复是虚构的。",
+                  "hash": "950b0340"
+                },
+                {
+                  "step": 10,
+                  "observed": "三份船期表",
+                  "hash": "7ecf5aca"
+                },
+                {
+                  "step": 11,
+                  "observed": "记下发布人和季节。等到换班次时，就知道该查哪里了。",
+                  "hash": "799e2647"
+                },
+                {
+                  "step": 12,
+                  "observed": "书店的明信片",
+                  "hash": "f115c2e7"
+                },
+                {
+                  "step": 13,
+                  "observed": "Turn left …",
+                  "hash": "33b6fa40"
+                },
+                {
+                  "step": 14,
+                  "observed": "原来的路口和方向都变了，句子的骨架还能用。",
+                  "hash": "e2d7ea84"
+                },
+                {
+                  "step": 15,
+                  "observed": "打烊后的五分钟",
+                  "hash": "7f064220"
+                },
+                {
+                  "step": 16,
+                  "observed": "给下一次练习定个小到今晚或明早就能做的目标。",
+                  "hash": "492c6d62"
+                },
+                {
+                  "step": 17,
+                  "observed": "蓝雨棚下见",
+                  "hash": "6780a9d5"
+                },
+                {
+                  "step": 18,
+                  "observed": "别替试走的人指路。记下他们停在哪儿，那就是下次要改的地方。",
+                  "hash": "28a2dae0"
+                },
+                {
+                  "step": 19,
+                  "observed": "最后一道闸门",
+                  "hash": "eeada420"
+                },
+                {
+                  "step": 20,
+                  "observed": "船票上有两个时间。要赶船，得先赶在闸门关上之前。",
+                  "hash": "b2f36504"
+                },
+                {
+                  "step": 21,
+                  "observed": "柜台空出了一角",
+                  "hash": "79d7b920"
+                },
+                {
+                  "step": 22,
+                  "observed": "在读者出门前把能用的那一页交到他手上。",
+                  "hash": "38a2687d"
+                },
+                {
+                  "step": 23,
+                  "observed": "抽屉里的两张图",
+                  "hash": "8764e1b0"
+                },
+                {
+                  "step": 24,
+                  "observed": "对照两次指路的记录，看看哪个路口仍说不清。",
+                  "hash": "451b563f"
+                },
+                {
+                  "step": 25,
+                  "observed": "暴雨过后",
+                  "hash": "f7b32014"
+                },
+                {
+                  "step": 26,
+                  "observed": "Turn right …",
+                  "hash": "5af79d03"
+                },
+                {
+                  "step": 27,
+                  "observed": "把这次绕行和第一条近路对照一下。什么变了？",
+                  "hash": "e3a7f0c6"
+                },
+                {
+                  "step": 28,
+                  "observed": "海风领航员",
+                  "hash": "1f23cc24"
+                },
+                {
+                  "step": 29,
+                  "observed": "要重新开始吗？",
+                  "hash": "24715a19"
+                },
+                {
+                  "step": 30,
+                  "observed": "夜车到站了",
+                  "hash": "bdd96bac"
+                }
+              ],
+              [
+                {
+                  "step": 0,
+                  "observed": "下午要认路，出门前先看看精力还剩多少。",
+                  "hash": "d061ecc5"
+                },
+                {
+                  "step": 1,
+                  "observed": "一双空着的雨靴",
+                  "hash": "d7c6becf"
+                },
+                {
+                  "step": 2,
+                  "observed": "想请人一起试走，先把上次失约的事说开。",
+                  "hash": "cf804c52"
+                },
+                {
+                  "step": 3,
+                  "observed": "第一位问路的客人",
+                  "hash": "f4b7678d"
+                },
+                {
+                  "step": 4,
+                  "observed": "把自己卡住的地方录下来，下次试走就知道该听哪一句。",
+                  "hash": "bb11aac"
+                },
+                {
+                  "step": 5,
+                  "observed": "灯塔怎么走？",
+                  "hash": "2ff1885d"
+                },
+                {
+                  "step": 6,
+                  "observed": "Turn right …",
+                  "hash": "e22b980e"
+                },
+                {
+                  "step": 7,
+                  "observed": "把地标接在 at 后面，听的人才知道在哪儿转。",
+                  "hash": "47d7ec52"
+                },
+                {
+                  "step": 8,
+                  "observed": "一封长邮件",
+                  "hash": "7d8eead5"
+                },
+                {
+                  "step": 9,
+                  "observed": "挑路线的毛病用不着房号。这里的 AI 回复是虚构的。",
+                  "hash": "df50a589"
+                },
+                {
+                  "step": 10,
+                  "observed": "三份船期表",
+                  "hash": "7ecf5aca"
+                },
+                {
+                  "step": 11,
+                  "observed": "记下发布人和季节。等到换班次时，就知道该查哪里了。",
+                  "hash": "69ca3467"
+                },
+                {
+                  "step": 12,
+                  "observed": "书店的明信片",
+                  "hash": "f115c2e7"
+                },
+                {
+                  "step": 13,
+                  "observed": "Turn left …",
+                  "hash": "33b6fa40"
+                },
+                {
+                  "step": 14,
+                  "observed": "原来的路口和方向都变了，句子的骨架还能用。",
+                  "hash": "20a058a4"
+                },
+                {
+                  "step": 15,
+                  "observed": "打烊后的五分钟",
+                  "hash": "f8271796"
+                },
+                {
+                  "step": 16,
+                  "observed": "给下一次练习定个小到今晚或明早就能做的目标。",
+                  "hash": "7d639162"
+                },
+                {
+                  "step": 17,
+                  "observed": "蓝雨棚下见",
+                  "hash": "6780a9d5"
+                },
+                {
+                  "step": 18,
+                  "observed": "别替试走的人指路。记下他们停在哪儿，那就是下次要改的地方。",
+                  "hash": "28a2dae0"
+                },
+                {
+                  "step": 19,
+                  "observed": "最后一道闸门",
+                  "hash": "eeada420"
+                },
+                {
+                  "step": 20,
+                  "observed": "船票上有两个时间。要赶船，得先赶在闸门关上之前。",
+                  "hash": "b2f36504"
+                },
+                {
+                  "step": 21,
+                  "observed": "柜台空出了一角",
+                  "hash": "727c7637"
+                },
+                {
+                  "step": 22,
+                  "observed": "在读者出门前把能用的那一页交到他手上。",
+                  "hash": "38a2687d"
+                },
+                {
+                  "step": 23,
+                  "observed": "抽屉里的两张图",
+                  "hash": "8764e1b0"
+                },
+                {
+                  "step": 24,
+                  "observed": "对照两次指路的记录，看看哪个路口仍说不清。",
+                  "hash": "451b563f"
+                },
+                {
+                  "step": 25,
+                  "observed": "暴雨过后",
+                  "hash": "f7b32014"
+                },
+                {
+                  "step": 26,
+                  "observed": "Turn right …",
+                  "hash": "5af79d03"
+                },
+                {
+                  "step": 27,
+                  "observed": "把这次绕行和第一条近路对照一下。什么变了？",
+                  "hash": "e3a7f0c6"
+                },
+                {
+                  "step": 28,
+                  "observed": "海风领航员",
+                  "hash": "1f23cc24"
+                },
+                {
+                  "step": 29,
+                  "observed": "要重新开始吗？",
+                  "hash": "24715a19"
+                },
+                {
+                  "step": 30,
+                  "observed": "夜车到站了",
+                  "hash": "bdd96bac"
+                }
+              ]
+            ],
+            "start": {
+              "variance": 2504.6726424585795,
+              "colors": 389,
+              "hash": "c7556d5e"
+            }
+          },
+          {
+            "platform": "phone",
+            "errors": [],
+            "runs": [
+              [
+                {
+                  "step": 0,
+                  "observed": "下午要认路，出门前先看看精力还剩多少。",
+                  "hash": "a763bf30"
+                },
+                {
+                  "step": 1,
+                  "observed": "一双空着的雨靴",
+                  "hash": "10297275"
+                },
+                {
+                  "step": 2,
+                  "observed": "想请人一起试走，先把上次失约的事说开。",
+                  "hash": "bbd88b82"
+                },
+                {
+                  "step": 3,
+                  "observed": "第一位问路的客人",
+                  "hash": "2cb15c0f"
+                },
+                {
+                  "step": 4,
+                  "observed": "把自己卡住的地方录下来，下次试走就知道该听哪一句。",
+                  "hash": "7e8bafc0"
+                },
+                {
+                  "step": 5,
+                  "observed": "灯塔怎么走？",
+                  "hash": "b610bbfd"
+                },
+                {
+                  "step": 6,
+                  "observed": "Turn right …",
+                  "hash": "123140c5"
+                },
+                {
+                  "step": 7,
+                  "observed": "把地标接在 at 后面，听的人才知道在哪儿转。",
+                  "hash": "f507de06"
+                },
+                {
+                  "step": 8,
+                  "observed": "一封长邮件",
+                  "hash": "66d04c8b"
+                },
+                {
+                  "step": 9,
+                  "observed": "挑路线的毛病用不着房号。这里的 AI 回复是虚构的。",
+                  "hash": "2b06b1ef"
+                },
+                {
+                  "step": 10,
+                  "observed": "三份船期表",
+                  "hash": "5fbd8083"
+                },
+                {
+                  "step": 11,
+                  "observed": "记下发布人和季节。等到换班次时，就知道该查哪里了。",
+                  "hash": "e1c1bd4e"
+                },
+                {
+                  "step": 12,
+                  "observed": "书店的明信片",
+                  "hash": "a0f12014"
+                },
+                {
+                  "step": 13,
+                  "observed": "Turn left …",
+                  "hash": "71b16779"
+                },
+                {
+                  "step": 14,
+                  "observed": "原来的路口和方向都变了，句子的骨架还能用。",
+                  "hash": "3add44ee"
+                },
+                {
+                  "step": 15,
+                  "observed": "打烊后的五分钟",
+                  "hash": "9f26b3c3"
+                },
+                {
+                  "step": 16,
+                  "observed": "给下一次练习定个小到今晚或明早就能做的目标。",
+                  "hash": "ccddb832"
+                },
+                {
+                  "step": 17,
+                  "observed": "蓝雨棚下见",
+                  "hash": "7dc1e4d7"
+                },
+                {
+                  "step": 18,
+                  "observed": "别替试走的人指路。记下他们停在哪儿，那就是下次要改的地方。",
+                  "hash": "5605c5ec"
+                },
+                {
+                  "step": 19,
+                  "observed": "最后一道闸门",
+                  "hash": "9834016b"
+                },
+                {
+                  "step": 20,
+                  "observed": "船票上有两个时间。要赶船，得先赶在闸门关上之前。",
+                  "hash": "2e7e8e25"
+                },
+                {
+                  "step": 21,
+                  "observed": "柜台空出了一角",
+                  "hash": "8b075662"
+                },
+                {
+                  "step": 22,
+                  "observed": "在读者出门前把能用的那一页交到他手上。",
+                  "hash": "58c9e238"
+                },
+                {
+                  "step": 23,
+                  "observed": "抽屉里的两张图",
+                  "hash": "30b1cd40"
+                },
+                {
+                  "step": 24,
+                  "observed": "对照两次指路的记录，看看哪个路口仍说不清。",
+                  "hash": "1ff3115b"
+                },
+                {
+                  "step": 25,
+                  "observed": "暴雨过后",
+                  "hash": "860e84f4"
+                },
+                {
+                  "step": 26,
+                  "observed": "Turn right …",
+                  "hash": "6be8b468"
+                },
+                {
+                  "step": 27,
+                  "observed": "把这次绕行和第一条近路对照一下。什么变了？",
+                  "hash": "b1e360de"
+                },
+                {
+                  "step": 28,
+                  "observed": "海风领航员",
+                  "hash": "39e9c8d2"
+                },
+                {
+                  "step": 29,
+                  "observed": "要重新开始吗？",
+                  "hash": "862b9ba1"
+                },
+                {
+                  "step": 30,
+                  "observed": "夜车到站了",
+                  "hash": "52381cd4"
+                }
+              ],
+              [
+                {
+                  "step": 0,
+                  "observed": "下午要认路，出门前先看看精力还剩多少。",
+                  "hash": "a763bf30"
+                },
+                {
+                  "step": 1,
+                  "observed": "一双空着的雨靴",
+                  "hash": "10297275"
+                },
+                {
+                  "step": 2,
+                  "observed": "想请人一起试走，先把上次失约的事说开。",
+                  "hash": "bbd88b82"
+                },
+                {
+                  "step": 3,
+                  "observed": "第一位问路的客人",
+                  "hash": "2cb15c0f"
+                },
+                {
+                  "step": 4,
+                  "observed": "把自己卡住的地方录下来，下次试走就知道该听哪一句。",
+                  "hash": "7e8bafc0"
+                },
+                {
+                  "step": 5,
+                  "observed": "灯塔怎么走？",
+                  "hash": "b610bbfd"
+                },
+                {
+                  "step": 6,
+                  "observed": "Turn right …",
+                  "hash": "123140c5"
+                },
+                {
+                  "step": 7,
+                  "observed": "把地标接在 at 后面，听的人才知道在哪儿转。",
+                  "hash": "f507de06"
+                },
+                {
+                  "step": 8,
+                  "observed": "一封长邮件",
+                  "hash": "66d04c8b"
+                },
+                {
+                  "step": 9,
+                  "observed": "挑路线的毛病用不着房号。这里的 AI 回复是虚构的。",
+                  "hash": "2b06b1ef"
+                },
+                {
+                  "step": 10,
+                  "observed": "三份船期表",
+                  "hash": "5fbd8083"
+                },
+                {
+                  "step": 11,
+                  "observed": "记下发布人和季节。等到换班次时，就知道该查哪里了。",
+                  "hash": "e1c1bd4e"
+                },
+                {
+                  "step": 12,
+                  "observed": "书店的明信片",
+                  "hash": "a0f12014"
+                },
+                {
+                  "step": 13,
+                  "observed": "Turn left …",
+                  "hash": "71b16779"
+                },
+                {
+                  "step": 14,
+                  "observed": "原来的路口和方向都变了，句子的骨架还能用。",
+                  "hash": "3add44ee"
+                },
+                {
+                  "step": 15,
+                  "observed": "打烊后的五分钟",
+                  "hash": "9f26b3c3"
+                },
+                {
+                  "step": 16,
+                  "observed": "给下一次练习定个小到今晚或明早就能做的目标。",
+                  "hash": "41bb8402"
+                },
+                {
+                  "step": 17,
+                  "observed": "蓝雨棚下见",
+                  "hash": "7dc1e4d7"
+                },
+                {
+                  "step": 18,
+                  "observed": "别替试走的人指路。记下他们停在哪儿，那就是下次要改的地方。",
+                  "hash": "5605c5ec"
+                },
+                {
+                  "step": 19,
+                  "observed": "最后一道闸门",
+                  "hash": "bb73dd9f"
+                },
+                {
+                  "step": 20,
+                  "observed": "船票上有两个时间。要赶船，得先赶在闸门关上之前。",
+                  "hash": "ccfbf3cc"
+                },
+                {
+                  "step": 21,
+                  "observed": "柜台空出了一角",
+                  "hash": "8b075662"
+                },
+                {
+                  "step": 22,
+                  "observed": "在读者出门前把能用的那一页交到他手上。",
+                  "hash": "58c9e238"
+                },
+                {
+                  "step": 23,
+                  "observed": "抽屉里的两张图",
+                  "hash": "30b1cd40"
+                },
+                {
+                  "step": 24,
+                  "observed": "对照两次指路的记录，看看哪个路口仍说不清。",
+                  "hash": "1ff3115b"
+                },
+                {
+                  "step": 25,
+                  "observed": "暴雨过后",
+                  "hash": "860e84f4"
+                },
+                {
+                  "step": 26,
+                  "observed": "Turn right …",
+                  "hash": "6be8b468"
+                },
+                {
+                  "step": 27,
+                  "observed": "把这次绕行和第一条近路对照一下。什么变了？",
+                  "hash": "200e3c8a"
+                },
+                {
+                  "step": 28,
+                  "observed": "海风领航员",
+                  "hash": "39e9c8d2"
+                },
+                {
+                  "step": 29,
+                  "observed": "要重新开始吗？",
+                  "hash": "862b9ba1"
+                },
+                {
+                  "step": 30,
+                  "observed": "夜车到站了",
+                  "hash": "52381cd4"
+                }
+              ]
+            ],
+            "start": {
+              "variance": 2604.8042064098627,
+              "colors": 574,
+              "hash": "6cd84022"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "digest": "sha256:77ad9d3cbf7b0fde981a5ef836676416d7f049df11c49f8584fb58cdb2ddc452",
+  "evidenceDigest": "sha256:9d331250a72181f2a651465786f93239b3bf72763c19e0ef10941168f32377d8",
+  "profile": "portfolio",
+  "buildDigest": "sha256:d1e86d3624ae693149f6e89e4cc8ce783fde94d37bbb59c3c180d6b53f5d2616",
+  "runtimeDigest": "0e590471794670d0eb17f0807b52eda8cb650e0a72af49bdef0644c0c7074d3a",
+  "evidenceSet": {
+    "id": "player",
+    "version": 4,
+    "buildDigest": "sha256:d1e86d3624ae693149f6e89e4cc8ce783fde94d37bbb59c3c180d6b53f5d2616"
+  },
+  "qualifications": {
+    "safety": "PASS",
+    "playability": "PASS",
+    "review": "PENDING",
+    "capabilities": {
+      "agents": "NOT_APPLICABLE",
+      "environment": "NOT_APPLICABLE",
+      "determinism": "NOT_APPLICABLE",
+      "training": "NOT_APPLICABLE",
+      "harness": "NOT_APPLICABLE",
+      "teaching": "NOT_APPLICABLE",
+      "audio": "NOT_APPLICABLE"
+    }
+  },
+  "level": "auto",
+  "admissionProblems": [],
+  "notVerified": "Not verified\nBeyond these checks: real players’ learning, long play sessions, and devices outside the platforms declared in ga.json."
+}
